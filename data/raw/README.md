@@ -1,0 +1,1 @@
+Download the IBM Telco Customer Churn CSV from the dataset link in the root README and save it here as `WA_Fn-UseC_-Telco-Customer-Churn.csv`. The raw data file is intentionally not committed to GitHub.
